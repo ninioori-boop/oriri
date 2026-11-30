@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="גלובוס זהוב ולצידו שלושה פסים: השילוש הקדוש עם שלושה חלקים, טנגו עם שניים, וקרן אחת עם חלק אחד">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="גלובוס זהוב ולצידו שלושה פסים: השילוש הקדוש עם שלושה חלקים, עולם מפותח ומתפתחים עם שניים, וקרן אחת עם חלק אחד">
   <defs>
     <linearGradient id="bgw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF9F4"/><stop offset="1" stop-color="#F1EBDD"/></linearGradient>
     <linearGradient id="gw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DCBD62"/><stop offset="1" stop-color="#C9A33F"/></linearGradient>
@@ -42,7 +42,7 @@
   <g font-family="Assistant, 'Segoe UI', Arial, sans-serif" direction="rtl" text-anchor="start">
     <text x="1120" y="205" font-size="34" font-weight="700" fill="#1a1a1a">השילוש הקדוש</text>
     <text x="1120" y="240" font-size="24" fill="#7a746a">3 קרנות</text>
-    <text x="1120" y="335" font-size="34" font-weight="700" fill="#1a1a1a">טנגו</text>
+    <text x="1120" y="335" font-size="30" font-weight="700" fill="#1a1a1a">עולם + מתפתחים</text>
     <text x="1120" y="370" font-size="24" fill="#7a746a">2 קרנות</text>
     <text x="1120" y="465" font-size="34" font-weight="700" fill="#1a1a1a">קרן אחת</text>
     <text x="1120" y="500" font-size="24" fill="#7a746a">על מדד עולמי</text>
@@ -50,6 +50,6 @@
 
   <g font-family="Assistant, 'Segoe UI', Arial, sans-serif" text-anchor="middle" direction="rtl">
     <text x="600" y="625" font-size="42" font-weight="700" fill="#1a1a1a">שלוש דרכים להיחשף לכל העולם</text>
-    <text x="600" y="669" font-size="28" fill="#7a746a">ההבדל בתשואה ביניהן קטן מאחוז בשנה</text>
+    <text x="600" y="669" font-size="28" fill="#7a746a">פסיביות, זולות ומפוזרות על כל העולם</text>
   </g>
 </svg>
