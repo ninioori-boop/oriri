@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <title>3 דרכים להיחשף לכל העולם בהשקעה פסיבית | הכלכלן של הבית</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="השילוש הקדוש, טנגו או קרן אחת על מדד עולמי: מה יש בכל תיק, שמות הקרנות, מספרי הנייר ודמי הניהול, ואיך קונים בפועל">
+  <style>
+
+    :root {
+      --white: #ffffff;
+      --black: #111111;
+      --gold: #C9A33F;
+      --gold-light: #D4B054;
+      --gray-dark: #2a2a2a;
+      --gray-medium: #4a4a4a;
+      --gray-light: #f5f5f5;
+      --gray-text: #666;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    body {
+      font-family: 'Assistant', sans-serif;
+      background: var(--gray-light);
+      color: var(--black);
+      line-height: 1.8;
+      direction: rtl;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+      padding: 2rem;
+    }
+
+    .header-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .brand-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .back-link {
+      background: var(--black);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.7rem 1.8rem;
+      border-radius: 50px;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .back-link:hover {
+      background: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(201, 163, 63, 0.4);
+    }
+
+    article {
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 0 2rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin-bottom: 2rem;
+      color: var(--black);
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin: 2.5rem 0 1.5rem;
+      color: var(--black);
+    }
+
+    h3 {
+      font-size: 1.4rem;
+      margin: 2rem 0 1rem;
+      color: var(--black);
+    }
+
+    p {
+      margin-bottom: 1.5rem;
+      font-size: 1.15rem;
+      line-height: 1.9;
+    }
+
+    .highlight {
+      background: var(--white);
+      padding: 2rem;
+      border-right: 4px solid var(--gold);
+      margin: 2rem 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .step-box {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .step-box h3 {
+      color: var(--gold);
+      margin-top: 0;
+    }
+
+    .funds-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 2rem 0;
+      background: var(--white);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    .funds-table th,
+    .funds-table td {
+      padding: 1.2rem 1rem;
+      text-align: right;
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+    }
+
+    .funds-table th {
+      background: var(--gray-dark);
+      color: var(--white);
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+
+    .funds-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .funds-table tr:hover td {
+      background: rgba(201, 163, 63, 0.05);
+    }
+
+    .funds-table td:first-child {
+      font-weight: 600;
+    }
+
+    .info-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .info-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--white);
+      font-size: 0.7rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      flex-shrink: 0;
+      position: relative;
+      line-height: 1;
+    }
+
+    .info-btn:focus { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+    .info-tooltip {
+      display: none;
+      position: absolute;
+      bottom: calc(100% + 8px);
+      right: 0;
+      background: var(--gray-dark);
+      color: var(--white);
+      font-size: 0.88rem;
+      font-weight: 400;
+      line-height: 1.55;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      width: 220px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+      z-index: 10;
+      text-align: right;
+      white-space: normal;
+    }
+
+    .info-tooltip::after {
+      content: '';
+      position: absolute;
+      top: 100%;
+      right: 4px;
+      border: 6px solid transparent;
+      border-top-color: var(--gray-dark);
+    }
+
+    .info-btn.open .info-tooltip { display: block; }
+
+    .note-box {
+      background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+      padding: 1.5rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+      border-right: 4px solid var(--gold);
+    }
+
+    .note-box p {
+      margin-bottom: 0;
+      font-size: 1.05rem;
+    }
+
+    .cta-box {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      color: var(--black);
+      padding: 2.5rem;
+      text-align: center;
+      margin: 3rem 0;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(201, 163, 63, 0.3);
+    }
+
+    .cta-box h3 {
+      margin-bottom: 1rem;
+      font-size: 1.8rem;
+      color: var(--black);
+    }
+    
+    .cta-box p {
+      color: var(--black);
+      font-weight: 500;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--black);
+      color: var(--white);
+      padding: 1rem 2.5rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      margin-top: 1rem;
+      text-decoration: none;
+      border-radius: 50px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    .btn:hover {
+      background: var(--white);
+      color: var(--black);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    footer {
+      background: var(--gray-dark);
+      color: var(--white);
+      text-align: center;
+      padding: 2rem;
+      margin-top: 4rem;
+    }
+
+    .ltr { direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+    .funds-table td { overflow-wrap: break-word; }
+    .funds-table td:nth-child(3), .funds-table td:nth-child(4) { white-space: nowrap; }
+
+    @media (max-width: 600px) {
+      .funds-table {
+        font-size: 0.9rem;
+      }
+      
+      .funds-table th,
+      .funds-table td {
+        padding: 0.8rem 0.6rem;
+      }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600&family=Heebo:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="page-article page-light">
+  <!-- Site header (shared) -->
+  <div class="site-nav" role="banner">
+    <a href="index.html" class="site-brand" aria-label="הכלכלן של הבית">
+      <img src="logo.png" alt="">
+      <span class="site-brand-name">הכלכלן של הבית</span>
+    </a>
+    <nav class="site-links" aria-label="ניווט ראשי">
+      <a href="index.html">דף הבית</a>
+      <a href="blog.html" class="active" aria-current="page">בלוג</a>
+      <a href="program.html">תוכנית הליווי</a>
+      <a href="advisors.html" class="site-nav-pro">ליועצים<span class="site-nav-badge">חדש</span></a>
+      <a href="index.html#story">עליי</a>
+    </nav>
+    <button class="site-menu-toggle" type="button" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="site-menu">
+      <span class="bars"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+  <aside class="site-menu" id="site-menu" aria-hidden="true">
+    <nav aria-label="ניווט ראשי">
+      <a href="index.html">דף הבית</a>
+      <a href="blog.html" class="active" aria-current="page">בלוג</a>
+      <a href="program.html">תוכנית הליווי</a>
+      <a href="advisors.html" class="site-nav-pro">ליועצים<span class="site-nav-badge">חדש</span></a>
+      <a href="index.html#story">עליי</a>
+    </nav>
+    <a href="https://wa.me/972544240213?text=%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%99%D7%A7%D7%94%20%D7%A7%D7%A6%D7%A8%D7%94" target="_blank" rel="noopener" class="site-btn-primary"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM21.305 18.694c-0.372-0.186-2.197-1.083-2.537-1.208-0.341-0.124-0.589-0.186-0.837 0.186s-0.961 1.208-1.179 1.456c-0.217 0.248-0.434 0.279-0.806 0.093s-1.571-0.579-2.991-1.845c-1.107-0.986-1.854-2.204-2.071-2.576s-0.023-0.573 0.163-0.759c0.167-0.166 0.372-0.434 0.558-0.651s0.248-0.372 0.372-0.62c0.124-0.248 0.062-0.465-0.031-0.651s-0.837-2.010-1.147-2.752c-0.303-0.724-0.611-0.625-0.837-0.637-0.217-0.011-0.465-0.013-0.713-0.013s-0.651 0.093-0.992 0.465c-0.341 0.372-1.301 1.271-1.301 3.101s1.332 3.596 1.518 3.844c0.186 0.248 2.625 4.006 6.359 5.617 0.888 0.383 1.581 0.612 2.122 0.783 0.892 0.283 1.704 0.243 2.347 0.147 0.716-0.107 2.197-0.898 2.507-1.766s0.31-1.611 0.217-1.766c-0.093-0.155-0.341-0.248-0.713-0.434z"/></svg>בדיקה חינם בוואטסאפ</a>
+    <div class="site-menu-foot">© 2026 הכלכלן של הבית</div>
+  </aside>
+  <div class="site-backdrop" aria-hidden="true"></div>
+  <a href="https://wa.me/972544240213?text=%D7%94%D7%99%D7%99%20%D7%90%D7%95%D7%A8%D7%99%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%A2%D7%9C%203%20%D7%93%D7%A8%D7%9B%D7%99%D7%9D%20%D7%9C%D7%94%D7%99%D7%97%D7%A9%D7%A3%20%D7%9C%D7%9B%D7%9C%20%D7%94%D7%A2%D7%95%D7%9C%D7%9D%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%99%D7%A7%D7%94%20%D7%A7%D7%A6%D7%A8%D7%94" target="_blank" rel="noopener" class="site-wa-float" aria-label="בדיקה חינם בוואטסאפ"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM21.305 18.694c-0.372-0.186-2.197-1.083-2.537-1.208-0.341-0.124-0.589-0.186-0.837 0.186s-0.961 1.208-1.179 1.456c-0.217 0.248-0.434 0.279-0.806 0.093s-1.571-0.579-2.991-1.845c-1.107-0.986-1.854-2.204-2.071-2.576s-0.023-0.573 0.163-0.759c0.167-0.166 0.372-0.434 0.558-0.651s0.248-0.372 0.372-0.62c0.124-0.248 0.062-0.465-0.031-0.651s-0.837-2.010-1.147-2.752c-0.303-0.724-0.611-0.625-0.837-0.637-0.217-0.011-0.465-0.013-0.713-0.013s-0.651 0.093-0.992 0.465c-0.341 0.372-1.301 1.271-1.301 3.101s1.332 3.596 1.518 3.844c0.186 0.248 2.625 4.006 6.359 5.617 0.888 0.383 1.581 0.612 2.122 0.783 0.892 0.283 1.704 0.243 2.347 0.147 0.716-0.107 2.197-0.898 2.507-1.766s0.31-1.611 0.217-1.766c-0.093-0.155-0.341-0.248-0.713-0.434z"/></svg></a>
+
+  <article class="post">
+    <nav class="post-crumbs" aria-label="מיקום באתר"><a href="index.html">דף הבית</a><span aria-hidden="true">/</span><a href="blog.html" aria-current="page">בלוג</a></nav>
+    <h1>3 דרכים להיחשף לכל העולם בהשקעה פסיבית: הקרנות ומספרי הנייר</h1>
+    <p class="post-meta"><strong>אורי ניניו</strong><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-30">30 בנובמבר 2026</time><span class="sep" aria-hidden="true">·</span><span>5 דקות קריאה</span></p>
+
+    <p class="intro">בסרטון האחרון הסברתי למה אני לא משקיע יותר ב-<span class="ltr">S&amp;P 500</span>: כשקונים רק אותו, שמים את כל הכסף על מדינה אחת. אז איך כן נחשפים לכל העולם? יש שלוש דרכים מוכרות, והמדריך הזה מרכז את כולן: מה יש בכל תיק, באילו קרנות הוא בנוי, מה מספר הנייר של כל קרן וכמה היא עולה. ובסוף, דרך רביעית למי שיש לו אזרחות אמריקאית.</p>
+
+    <div class="highlight">
+      <p style="font-size: 1.15rem; margin-bottom: 0;"><strong>השורה התחתונה לפני הכול:</strong> בין 2016 לאוקטובר 2026 ההבדל בתשואה בין שלושת התיקים היה קטן מאחוז בשנה, וברמת תנודתיות כמעט זהה. ההבדל האמיתי ביניהם הוא כמה קרנות צריך להחזיק וכמה עבודה זה דורש מכם.</p>
+    </div>
+
+    <div class="step-box">
+      <h3>דרך 1: השילוש הקדוש</h3>
+      <p>שלוש קרנות: ארצות הברית, אירופה ושווקים מתעוררים. זה אחד התיקים המוכרים ביותר בקרב משקיעים פסיביים בישראל, וההרכב שלמטה הוא התיק שזכה בתחרות תיקי הגולשים בבלוג של זיק.</p>
+      <p style="margin-bottom: 0;">שימו לב לנקודה שרוב האנשים מפספסים: גם בתיק הזה <strong>67% מהכסף הוא בארצות הברית</strong>. וזה לא ייחודי לו: גם בשתי הדרכים האחרות ארה"ב היא בערך שני שלישים, פשוט כי זה המשקל שלה בשוק המניות העולמי. כלומר בשום דרך לא מוותרים על אמריקה, רק לא שמים עליה את כל הביצים. ועוד דבר: בשילוש חסרות מדינות מפותחות מחוץ לאירופה, כמו יפן, קנדה ואוסטרליה.</p>
+    </div>
+
+    <table class="funds-table">
+      <thead>
+        <tr>
+          <th>חלק בתיק</th>
+          <th>שם הקרן</th>
+          <th>מספר נייר</th>
+          <th>דמי ניהול</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>67% ארה"ב</td><td>INVESCO S&amp;P 500 UCITS ETF</td><td>1183441</td><td>0.05%</td></tr>
+        <tr><td>21% אירופה</td><td>ISHARES CORE MSCI EUROPE UCITS ETF EUR (ACC)</td><td>1159094</td><td>0.12%</td></tr>
+        <tr><td>12% שווקים מתעוררים</td><td>INVESCO MSCI EMERGING MARKETS UCITS ETF</td><td>1183490</td><td>0.09%</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size: 0.95rem; opacity: 0.8;">דמי ניהול משוקללים לתיק: כ-0.07% בשנה.</p>
+
+    <div class="step-box">
+      <h3>דרך 2: טנגו</h3>
+      <p>שתי קרנות בלבד: 90% עולם מפותח ו-10% שווקים מתעוררים. את התיק בנה זיק, והוא נקרא טנגו כי צריך שניים בשביל לרקוד.</p>
+      <p style="margin-bottom: 0;">היתרון שלו: קרן העולם המפותח היא <strong>סינתטית</strong>. היא לא מחזיקה את המניות עצמן, אלא מקבלת את התשואה שלהן דרך הסכם עם בנק. בגלל זה היא לא משלמת מס דיבידנד על החלק האמריקאי, שהוא רוב הקרן. החיסרון: היא תלויה בצד השני של ההסכם. זו הסיבה שדמי הניהול של התיק הזה הם הנמוכים מבין השלושה.</p>
+    </div>
+
+    <table class="funds-table">
+      <thead>
+        <tr>
+          <th>חלק בתיק</th>
+          <th>שם הקרן</th>
+          <th>מספר נייר</th>
+          <th>דמי ניהול</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>90% עולם מפותח</td><td>INVESCO MSCI WORLD UCITS ETF ACC</td><td>1185164</td><td>0.05%</td></tr>
+        <tr><td>10% שווקים מתעוררים</td><td>INVESCO MSCI EMERGING MARKETS UCITS ETF</td><td>1183490</td><td>0.09%</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size: 0.95rem; opacity: 0.8;">דמי ניהול משוקללים לתיק: כ-0.05% בשנה.</p>
+
+    <div class="step-box">
+      <h3>דרך 3: קרן אחת על מדד עולמי</h3>
+      <p style="margin-bottom: 0;">הכי פשוט שיש. קרן אחת שעוקבת אחרי מדד <span class="ltr">FTSE All-World</span>, שמכסה מדינות מפותחות ומתעוררות יחד, וזהו. אין מה לאזן, אין מה לחשב, ואין צורך להחליט על משקלות. המחיר: דמי ניהול גבוהים פי שלושה מטנגו. על 100,000 ₪ זה הפרש של כ-100 ₪ בשנה.</p>
+    </div>
+
+    <table class="funds-table">
+      <thead>
+        <tr>
+          <th>חלק בתיק</th>
+          <th>שם הקרן</th>
+          <th>מספר נייר</th>
+          <th>דמי ניהול</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>100% עולם</td><td>INVESCO FTSE ALL-WORLD UCITS ETF</td><td>1209220</td><td>0.15%</td></tr>
+      </tbody>
+    </table>
+
+    <h2>שלושת התיקים זה לצד זה</h2>
+
+    <table class="funds-table">
+      <thead>
+        <tr>
+          <th></th>
+          <th>השילוש הקדוש</th>
+          <th>טנגו</th>
+          <th>קרן אחת</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>כמה קרנות</td><td>3</td><td>2</td><td>1</td></tr>
+        <tr><td>חלק ארה"ב בתיק</td><td>67%</td><td>כ-65%</td><td>כ-64%</td></tr>
+        <tr><td>דמי ניהול משוקללים</td><td>0.07%</td><td>0.05%</td><td>0.15%</td></tr>
+        <tr><td>תשואה ממוצעת שנתית</td><td>10.37%</td><td>9.87%</td><td>9.59%</td></tr>
+        <tr><td>סטיית תקן</td><td>11.41%</td><td>11.14%</td><td>11.68%</td></tr>
+        <tr><td>צריך לאזן?</td><td>כן</td><td>כן</td><td>לא</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size: 0.95rem; opacity: 0.8;">התשואה וסטיית התקן מחושבות לתקופה <span class="ltr">1/1/2016</span> עד <span class="ltr">9/10/2026</span>. חלק ארה"ב בטנגו ובקרן האחת הוא הערכה לפי משקל ארה"ב במדדי <span class="ltr">MSCI World</span> ו-<span class="ltr">ACWI</span> באוקטובר 2026, והוא משתנה עם השוק. תשואות עבר אינן מבטיחות תשואה עתידית.</p>
+
+    <h2>למה דווקא קרנות איריות?</h2>
+
+    <p>כל הקרנות במדריך הן קרנות איריות שנסחרות גם בבורסה בתל אביב, בשקלים. יש לזה שתי סיבות:</p>
+    <p><strong>מס עיזבון אמריקאי.</strong> מי שאינו אזרח אמריקאי ומחזיק קרנות אמריקאיות חשוף למס עיזבון בארה"ב על שווי שמעל 60,000 דולר. קרנות איריות לא חשופות למס הזה.</p>
+    <p style="margin-bottom: 0;"><strong>מס דיבידנד.</strong> קרן אירית פיזית משלמת 15% מס על הדיבידנד האמריקאי, לעומת 25% בקרן אמריקאית. קרן סינתטית, כמו קרן העולם בטנגו, לא משלמת עליו בכלל. וכל הקרנות במדריך צוברות: הן לא מחלקות דיבידנד לחשבון שלכם, אלא משקיעות אותו מחדש.</p>
+
+    <h2>ואם אתם אזרחים אמריקאים: VT</h2>
+
+    <p>לאזרחים אמריקאים התמונה מתהפכת. בעיני מס הכנסה האמריקאי, קרן שאינה רשומה בארה"ב, כולל כל הקרנות האיריות במדריך הזה וגם קרנות סל ישראליות, עלולה להיחשב <strong><span class="ltr">PFIC</span></strong>. זה מסלול מיסוי עונשי, עם דיווח מסובך כל שנה. לכן מי שיש לו אזרחות אמריקאית מחזיק בדרך כלל קרנות אמריקאיות, ושם האפשרות הפשוטה ביותר לכל העולם היא קרן אחת: <strong>VT</strong>.</p>
+
+    <div class="step-box">
+      <h3>דרך 4, לאזרחים אמריקאים: קרן אחת אמריקאית על כל העולם</h3>
+      <p style="margin-bottom: 0;">VT של ואנגארד עוקבת אחרי מדד <span class="ltr">FTSE Global All Cap</span>, שכולל מדינות מפותחות ומתעוררות, וגם חברות קטנות. זה אותו רעיון כמו דרך 3, רק בגרסה אמריקאית. גם כאן ארה"ב היא בערך שני שלישים מהקרן, ואין מה לאזן.</p>
+    </div>
+
+    <table class="funds-table">
+      <thead>
+        <tr>
+          <th>חלק בתיק</th>
+          <th>שם הקרן</th>
+          <th>סימול</th>
+          <th>דמי ניהול</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>100% עולם</td><td>VANGUARD TOTAL WORLD STOCK ETF</td><td>VT</td><td>0.06%</td></tr>
+      </tbody>
+    </table>
+
+    <p>שלושה הבדלים שכדאי להכיר:</p>
+    <p><strong>איפה קונים.</strong> VT לא נסחרת בבורסה בתל אביב. קונים אותה בבורסה האמריקאית, בדולרים, דרך חשבון מסחר שמאפשר לקנות ניירות בארה"ב. מחפשים אותה לפי הסימול VT ולא לפי מספר נייר.</p>
+    <p><strong>דיבידנד.</strong> VT מחלקת דיבידנד ארבע פעמים בשנה, והוא נכנס לחשבון שלכם. כדי שהכסף ימשיך לעבוד, משקיעים אותו מחדש בעצמכם, או מפעילים השקעה חוזרת אוטומטית אם חשבון המסחר מציע את זה.</p>
+    <p style="margin-bottom: 0;"><strong>מס עיזבון.</strong> הסיבה שבגללה ישראלים מתרחקים מקרנות אמריקאיות לא רלוונטית לאזרח אמריקאי, כי הוא כפוף למס העיזבון האמריקאי בכל מקרה, לא משנה באיזו קרן הוא מחזיק.</p>
+
+    <div class="note-box">
+      <p><strong>חשוב:</strong> אזרח אמריקאי שגר בישראל מדווח לשתי מדינות. לפני שאתם קונים, תתייעצו עם יועץ מס שמכיר את שתי המערכות. הוא יגיד לכם איך לדווח, ואיפה עדיף להחזיק את החשבון.</p>
+    </div>
+
+    <h2>איך קונים בפועל</h2>
+
+    <div class="step-box">
+      <h3>שלב 1: חשבון מסחר בבית השקעות</h3>
+      <p style="margin-bottom: 0;">בניגוד לקרן כספית, שעליה הבנק לא גובה עמלות, על קרנות סל הפער בין בנק לבית השקעות עצום: עמלות קנייה, דמי משמרת ודמי ניהול חשבון. לכן לקרנות האלה עדיף חשבון מסחר בבית השקעות. משווים את העמלות בין כמה בתים, ופותחים חשבון אונליין בכמה דקות.</p>
+    </div>
+
+    <div class="step-box">
+      <h3>שלב 2: מחפשים לפי מספר הנייר</h3>
+      <p style="margin-bottom: 0;">באפליקציה של חשבון המסחר מקלידים את מספר הנייר מהטבלה. ככה לא מתבלבלים בין קרנות עם שמות דומים: לאותו מדד יש לפעמים כמה קרנות, בגרסה צוברת ובגרסה מחלקת. מוודאים שהשם שמופיע זהה לשם שבטבלה.</p>
+    </div>
+
+    <div class="step-box">
+      <h3>שלב 3: קונים לפי סכום</h3>
+      <p style="margin-bottom: 0;">בוחרים קנייה, כותבים כמה כסף רוצים להשקיע, והמערכת מתרגמת את זה ליחידות. בשילוש ובטנגו עושים את זה לכל קרן בנפרד לפי האחוזים שלה בתיק. לדוגמה, בטנגו עם 10,000 ₪: 9,000 ₪ לקרן העולם המפותח ו-1,000 ₪ לקרן השווקים המתעוררים.</p>
+    </div>
+
+    <div class="step-box">
+      <h3>שלב 4: איזון, פעם בשנה</h3>
+      <p style="margin-bottom: 0;">בשילוש ובטנגו, אחרי שנה של תנודות האחוזים בתיק זזים. פעם בשנה בודקים, ואם חלק אחד ברח רחוק מהאחוז שלו, מכוונים חזרה. הכי פשוט לעשות את זה עם ההפקדות החדשות: מכניסים יותר כסף לחלק שירד, בלי למכור. ככה גם לא משלמים מס רווח הון. בקרן האחת השלב הזה לא קיים.</p>
+    </div>
+
+    <div class="note-box">
+      <p>אז מה לבחור? אין כאן נכון או לא נכון. מבחינתי הבסיס של התיק צריך להיות המדד העולמי, ומה שמעל זה כבר טעם אישי. הדבר החשוב באמת הוא לבחור תיק שתוכלו להמשיך איתו גם כשהשוק יורד, ולדעת במה אתם משקיעים.</p>
+    </div>
+
+    <p style="font-size: 0.95rem; opacity: 0.8;">מספרי הנייר, שמות הקרנות והמדדים אומתו באתר הבורסה לתל אביב ב-29 בנובמבר 2026. דמי הניהול לפי אתרי מנהלי הקרנות: <span class="ltr">Invesco</span> הורידה את דמי הניהול של קרן <span class="ltr">MSCI World</span> ל-0.05% באפריל 2026, ואת קרן השווקים המתעוררים ל-0.09%. דמי הניהול משתנים מדי פעם, אז שווה לבדוק אותם שוב לפני הקנייה. המדד של VT ודמי הניהול שלה, 0.06%, לפי אתר ואנגארד, נבדקו ב-30 בנובמבר 2026. VT לא נכללת בטבלת ההשוואה, ולכן אין לה שם נתוני תשואה.</p>
+
+    <p style="font-size: 0.95rem; opacity: 0.8;"><strong>זאת לא המלצה, מדובר בשיתוף ידע בלבד.</strong> המדריך לא מתחשב במצב האישי שלכם, במטרות שלכם או ברמת הסיכון שמתאימה לכם, ואינו תחליף לייעוץ השקעות שמותאם לכם. השקעה במניות כרוכה בסיכון, כולל הפסד של חלק מהכסף. תשואות עבר אינן מבטיחות תשואה עתידית.</p>
+
+    <div class="cta-box post-cta">
+      <h3>רוצים לבנות את התוכנית שלכם?</h3>
+      <p>שולחים הודעה קצרה בוואטסאפ, ואני אומר בכנות אם יש לי מה לתרום לכם.</p>
+      <a href="https://wa.me/972544240213?text=%D7%94%D7%99%D7%99%20%D7%90%D7%95%D7%A8%D7%99%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%A2%D7%9C%203%20%D7%93%D7%A8%D7%9B%D7%99%D7%9D%20%D7%9C%D7%94%D7%99%D7%97%D7%A9%D7%A3%20%D7%9C%D7%9B%D7%9C%20%D7%94%D7%A2%D7%95%D7%9C%D7%9D%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%99%D7%A7%D7%94%20%D7%A7%D7%A6%D7%A8%D7%94" target="_blank" rel="noopener" class="site-btn-primary"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM21.305 18.694c-0.372-0.186-2.197-1.083-2.537-1.208-0.341-0.124-0.589-0.186-0.837 0.186s-0.961 1.208-1.179 1.456c-0.217 0.248-0.434 0.279-0.806 0.093s-1.571-0.579-2.991-1.845c-1.107-0.986-1.854-2.204-2.071-2.576s-0.023-0.573 0.163-0.759c0.167-0.166 0.372-0.434 0.558-0.651s0.248-0.372 0.372-0.62c0.124-0.248 0.062-0.465-0.031-0.651s-0.837-2.010-1.147-2.752c-0.303-0.724-0.611-0.625-0.837-0.637-0.217-0.011-0.465-0.013-0.713-0.013s-0.651 0.093-0.992 0.465c-0.341 0.372-1.301 1.271-1.301 3.101s1.332 3.596 1.518 3.844c0.186 0.248 2.625 4.006 6.359 5.617 0.888 0.383 1.581 0.612 2.122 0.783 0.892 0.283 1.704 0.243 2.347 0.147 0.716-0.107 2.197-0.898 2.507-1.766s0.31-1.611 0.217-1.766c-0.093-0.155-0.341-0.248-0.713-0.434z"/></svg>בדיקה חינם בוואטסאפ</a>
+    </div>
+  </article>
+
+  <!-- Site footer (shared) -->
+  <div class="site-footer" role="contentinfo">
+    <div class="site-footer-inner">
+      <div>
+        <a href="index.html" class="site-footer-brand"><img src="logo.png" alt="" loading="lazy"><span>הכלכלן של הבית</span></a>
+        <p>ייעוץ כלכלי אישי שעוזר לכם לקחת שליטה על הכסף שלכם ולבנות עתיד פיננסי בטוח.</p>
+        <p class="site-footer-legal">אורי ניניו</p>
+        <a href="https://wa.me/972544240213?text=%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%99%D7%A7%D7%94%20%D7%A7%D7%A6%D7%A8%D7%94" target="_blank" rel="noopener" class="site-btn-primary"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM21.305 18.694c-0.372-0.186-2.197-1.083-2.537-1.208-0.341-0.124-0.589-0.186-0.837 0.186s-0.961 1.208-1.179 1.456c-0.217 0.248-0.434 0.279-0.806 0.093s-1.571-0.579-2.991-1.845c-1.107-0.986-1.854-2.204-2.071-2.576s-0.023-0.573 0.163-0.759c0.167-0.166 0.372-0.434 0.558-0.651s0.248-0.372 0.372-0.62c0.124-0.248 0.062-0.465-0.031-0.651s-0.837-2.010-1.147-2.752c-0.303-0.724-0.611-0.625-0.837-0.637-0.217-0.011-0.465-0.013-0.713-0.013s-0.651 0.093-0.992 0.465c-0.341 0.372-1.301 1.271-1.301 3.101s1.332 3.596 1.518 3.844c0.186 0.248 2.625 4.006 6.359 5.617 0.888 0.383 1.581 0.612 2.122 0.783 0.892 0.283 1.704 0.243 2.347 0.147 0.716-0.107 2.197-0.898 2.507-1.766s0.31-1.611 0.217-1.766c-0.093-0.155-0.341-0.248-0.713-0.434z"/></svg>בדיקה חינם בוואטסאפ</a>
+      </div>
+      <div>
+        <h4>צור קשר</h4>
+        <div class="site-footer-list">
+          <a href="mailto:ninioori@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>ninioori@gmail.com</span></a>
+          <a href="https://wa.me/972544240213?text=%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%99%D7%A7%D7%94%20%D7%A7%D7%A6%D7%A8%D7%94" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>וואטסאפ</span></a>
+          <a href="https://www.instagram.com/ori__ninio/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>אינסטגרם</span></a>
+          <a href="https://www.facebook.com/wrynynyw?locale=he_IL" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg><span>פייסבוק</span></a>
+        </div>
+      </div>
+      <div>
+        <h4>באתר</h4>
+        <div class="site-footer-list">
+          <a href="index.html">דף הבית</a>
+          <a href="blog.html">בלוג</a>
+          <a href="program.html">תוכנית הליווי</a>
+          <a href="advisors.html">ליועצים</a>
+          <a href="index.html#story">עליי</a>
+        </div>
+      </div>
+    </div>
+    <div class="site-footer-bottom">© 2026 הכלכלן של הבית · <a href="privacy.html">מדיניות פרטיות</a></div>
+  </div>
+
+  <script>
+    document.addEventListener('click', function(e) {
+      if (!e.target.closest('.info-btn')) {
+        document.querySelectorAll('.info-btn.open').forEach(function(b) { b.classList.remove('open'); });
+      }
+    });
+  </script>
+  <script src="assets/site.js" defer></script>
+  <script src="cookie-consent.js" defer></script>
+  <script src="site-analytics.js" defer></script>
+</body>
+</html>
+
