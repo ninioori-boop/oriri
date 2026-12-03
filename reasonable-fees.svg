@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="גרף עמודות של דמי ניהול סבירים מהצבירה: פנסיה 0.22%, קופת גמל 0.22%, קרן השתלמות 0.48%, ופוליסת חיסכון 0.88%">
+  <defs>
+    <linearGradient id="bgf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF9F4"/><stop offset="1" stop-color="#F1EBDD"/></linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bgf)"/>
+  <circle cx="900" cy="300" r="240" fill="#C9A33F" opacity="0.07"/>
+
+  <rect x="150" y="110" width="960" height="460" rx="28" fill="#FFFFFF" stroke="#E6DDC8" stroke-width="3"/>
+
+  <g>
+    <rect x="700" y="160" width="140" height="56" rx="12" fill="#CFAB47"/>
+    <rect x="700" y="260" width="140" height="56" rx="12" fill="#CFAB47"/>
+    <rect x="535" y="360" width="305" height="56" rx="12" fill="#CFAB47"/>
+    <rect x="280" y="460" width="560" height="56" rx="12" fill="#8d8677"/>
+  </g>
+
+  <g font-family="Assistant, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="end">
+    <text x="684" y="199" fill="#A98429">0.22%</text>
+    <text x="684" y="299" fill="#A98429">0.22%</text>
+    <text x="519" y="399" fill="#A98429">0.48%</text>
+    <text x="264" y="499" fill="#6f6959">0.88%</text>
+  </g>
+
+  <g font-family="Assistant, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" fill="#1a1a1a" direction="rtl" text-anchor="start">
+    <text x="1075" y="199">פנסיה</text>
+    <text x="1075" y="299">קופת גמל</text>
+    <text x="1075" y="399">קרן השתלמות</text>
+    <text x="1075" y="499">פוליסת חיסכון</text>
+  </g>
+
+  <g font-family="Assistant, 'Segoe UI', Arial, sans-serif" text-anchor="middle" direction="rtl">
+    <text x="600" y="640" font-size="42" font-weight="700" fill="#1a1a1a">כמה דמי ניהול זה סביר?</text>
+    <text x="600" y="684" font-size="28" fill="#7a746a">אחוז מהצבירה שנגבה מכם בכל שנה</text>
+  </g>
+</svg>
