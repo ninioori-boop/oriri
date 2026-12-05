@@ -338,6 +338,11 @@ body.site-menu-open { overflow: hidden; }
 }
 .site-wa-float svg { width: 30px; height: 30px; fill: #fff; }
 
+@media (max-width: 1120px) {
+  .site-nav { gap: 10px; }
+  .site-links a { padding: 9px 11px; font-size: 0.9rem; }
+  .site-brand-name { font-size: 0.95rem; }
+}
 @media (max-width: 900px) {
   .site-links { display: none; }
   .site-menu-toggle { display: flex; }
