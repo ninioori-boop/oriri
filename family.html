@@ -173,11 +173,132 @@
       </div>
     </section>
 
-    <!-- 03 FIT -->
-    <section class="o-sec">
+    <!-- 03 THE SYSTEM -->
+    <section class="o-sec" id="system">
       <div class="o-wrap">
         <div class="o-head o-reveal">
           <span class="o-num">03</span>
+          <div>
+            <h2>עובדים עם המערכת של הכלכלן של הבית</h2>
+            <p class="o-sub">הליווי לא נגמר כשהמפגש נגמר. כל שלב בתהליך נבנה בתוך המערכת, והיא נשארת פתוחה אצלכם גם בין המפגשים וגם אחריהם.</p>
+          </div>
+        </div>
+
+        <div class="o-sys o-reveal" data-tabs>
+          <div class="o-sys-tabs" role="tablist" aria-label="מסכים במערכת">
+            <button type="button" role="tab" id="t-map" aria-controls="p-map" aria-selected="true"><b>מיפוי</b><span>מפגש מיפוי</span></button>
+            <button type="button" role="tab" id="t-budget" aria-controls="p-budget" aria-selected="false" tabindex="-1"><b>תקציב חודשי</b><span>מפגש תקציב</span></button>
+            <button type="button" role="tab" id="t-log" aria-controls="p-log" aria-selected="false" tabindex="-1"><b>תיעוד הוצאות</b><span>כל יום, בין המפגשים</span></button>
+            <button type="button" role="tab" id="t-flow" aria-controls="p-flow" aria-selected="false" tabindex="-1"><b>תזרים</b><span>מפגש בקרה</span></button>
+            <button type="button" role="tab" id="t-loans" aria-controls="p-loans" aria-selected="false" tabindex="-1"><b>הלוואות</b><span>מפגש בקרה</span></button>
+            <button type="button" role="tab" id="t-goals" aria-controls="p-goals" aria-selected="false" tabindex="-1"><b>יעדים</b><span>מפגש תוכנית פיננסית</span></button>
+          </div>
+          <div class="o-sys-frame">
+            <div class="o-sys-bar" aria-hidden="true"><i></i><i></i><i></i><span>הכלכלן של הבית</span></div>
+            <figure class="o-sys-panel" role="tabpanel" id="p-map" aria-labelledby="t-map">
+              <img src="screenshots/mapping-categories.png" width="1701" height="872" alt="מסך המיפוי במערכת: ההוצאות מחולקות לפי קטגוריות">
+              <figcaption>כל ההוצאות לפי קטגוריה: אוכל, ביגוד, ביטוחים ועוד. בפעם הראשונה רואים לאן הכסף באמת הולך.</figcaption>
+            </figure>
+            <figure class="o-sys-panel" role="tabpanel" id="p-budget" aria-labelledby="t-budget" hidden>
+              <img src="screenshots/monthly-budget.png" width="1671" height="844" alt="מסך תקציב חודשי במערכת: תכנון מול ביצוע בפועל" loading="lazy">
+              <figcaption>תכנון מול ביצוע, חודש אחרי חודש. רואים איפה זה בורח, ומתקנים בזמן.</figcaption>
+            </figure>
+            <figure class="o-sys-panel" role="tabpanel" id="p-log" aria-labelledby="t-log" hidden>
+              <img src="screenshots/expense-log.png" width="1646" height="895" alt="מסך תיעוד הוצאות במערכת" loading="lazy">
+              <figcaption>רושמים הוצאה ברגע שהיא קורית, והיא נכנסת לקטגוריה הנכונה.</figcaption>
+            </figure>
+            <figure class="o-sys-panel" role="tabpanel" id="p-flow" aria-labelledby="t-flow" hidden>
+              <img src="screenshots/cashflow.png" width="1693" height="844" alt="מסך תזרים חודשי: הכנסות מול הוצאות והנטו שנשאר" loading="lazy">
+              <figcaption>הכנסות מול הוצאות, והנטו שנשאר בסוף החודש. התמונה המלאה במסך אחד.</figcaption>
+            </figure>
+            <figure class="o-sys-panel" role="tabpanel" id="p-loans" aria-labelledby="t-loans" hidden>
+              <img src="screenshots/loans.png" width="1636" height="892" alt="מחשבון הלוואות במערכת עם לוח סילוקין" loading="lazy">
+              <figcaption>לוח סילוקין לכל הלוואה. רואים כמה נשאר לשלם, ומחליטים מה עושים איתה.</figcaption>
+            </figure>
+            <figure class="o-sys-panel" role="tabpanel" id="p-goals" aria-labelledby="t-goals" hidden>
+              <img src="screenshots/goals.png" width="1614" height="863" alt="מסך יעדים פיננסיים: כמה לשים בצד כל חודש לכל יעד" loading="lazy">
+              <figcaption>טיסה, רכב, דירה. המערכת מחשבת כמה לשים בצד כל חודש כדי להגיע.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="o-bot o-reveal">
+          <div class="o-bot-head">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM21.305 18.694c-0.372-0.186-2.197-1.083-2.537-1.208-0.341-0.124-0.589-0.186-0.837 0.186s-0.961 1.208-1.179 1.456c-0.217 0.248-0.434 0.279-0.806 0.093s-1.571-0.579-2.991-1.845c-1.107-0.986-1.854-2.204-2.071-2.576s-0.023-0.573 0.163-0.759c0.167-0.166 0.372-0.434 0.558-0.651s0.248-0.372 0.372-0.62c0.124-0.248 0.062-0.465-0.031-0.651s-0.837-2.010-1.147-2.752c-0.303-0.724-0.611-0.625-0.837-0.637-0.217-0.011-0.465-0.013-0.713-0.013s-0.651 0.093-0.992 0.465c-0.341 0.372-1.301 1.271-1.301 3.101s1.332 3.596 1.518 3.844c0.186 0.248 2.625 4.006 6.359 5.617 0.888 0.383 1.581 0.612 2.122 0.783 0.892 0.283 1.704 0.243 2.347 0.147 0.716-0.107 2.197-0.898 2.507-1.766s0.31-1.611 0.217-1.766c-0.093-0.155-0.341-0.248-0.713-0.434z"/></svg>
+            <div>
+              <h3>וחבר פיננסי בוואטסאפ</h3>
+              <p>בוט שמכיר את הנתונים שלכם. כותבים, מקליטים הודעה קולית או מצלמים קבלה, והוא מתעד, עונה כמה נשאר, מעדכן את האפליקציה ונותן עצה. כלול בליווי.</p>
+            </div>
+          </div>
+          <div class="o-bot-grid">
+            <figure>
+              <img src="screenshots/bot-log.jpg" width="1003" height="453" alt="שיחה עם הבוט: רושמים קפה 18, ואחר כך כמה הוצאות בהודעה אחת" loading="lazy">
+              <figcaption><b>מתעדים הוצאה בהודעה</b>כותבים "קפה 18", והבוט מסווג ואומר כמה נשאר בתקציב.</figcaption>
+            </figure>
+            <figure>
+              <img src="screenshots/bot-delete.jpg" width="979" height="657" alt="שיחה עם הבוט: מחיקת הוצאה ותשובה לשאלה כמה נשאר באוכל" loading="lazy">
+              <figcaption><b>מתקנים ושואלים</b>"כמה נשאר לי באוכל?" מקבל תשובה מיד. וכל שינוי מקבל אישור לפני.</figcaption>
+            </figure>
+            <figure>
+              <img src="screenshots/bot-advice.jpg" width="969" height="464" alt="שיחה עם הבוט: שאלה על הלוואה ועצה לחזק קודם את כרית הביטחון" loading="lazy">
+              <figcaption><b>חושבים יחד</b>שואלים על ההלוואה ומקבלים שיקול דעת: קודם כרית ביטחון, ורק אחר כך להקדים תשלומים.</figcaption>
+            </figure>
+            <figure>
+              <img src="screenshots/bot-budget.jpg" width="976" height="665" alt="שיחה עם הבוט: עדכון תקציב הדלק ופתיחת יעד חופשה" loading="lazy">
+              <figcaption><b>מעדכנים תקציב ויעדים</b>"שים לי על דלק 800" או "תפתח יעד חופשה", והאפליקציה מתעדכנת.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 WHAT YOU GET -->
+    <section class="o-sec" id="gets">
+      <div class="o-wrap">
+        <div class="o-head o-reveal">
+          <span class="o-num">04</span>
+          <div>
+            <h2>מה מקבלים</h2>
+            <p class="o-sub">חלק מגיע ממני, במפגשים ובין המפגשים. וחלק נשאר אצלכם, גם אחרי שהתהליך נגמר.</p>
+          </div>
+        </div>
+        <div class="o-gets o-reveal">
+          <div class="o-gets-col me">
+            <div class="o-gets-head">
+              <img src="ori-photo.jpeg" width="1200" height="1600" alt="" loading="lazy">
+              <div><span>ממני</span><b>אורי, היועץ שלכם</b></div>
+            </div>
+            <ul>
+              <li>חמישה מפגשים אישיים, מתיאום ציפיות ועד תוכנית לטווח ארוך</li>
+              <li>מיפוי מלא של המצב הכלכלי שלכם, מא' ועד ת'</li>
+              <li>בניית תקציב יחד, עד שאתם שולטים בהוצאות</li>
+              <li>בדיקה של ההלוואות, הפנסיה והביטוחים, ואסטרטגיות לשיפור</li>
+              <li>מישהו שמכיר את התמונה המלאה שלכם וחושב איתכם על כל החלטה</li>
+            </ul>
+          </div>
+          <span class="o-gets-plus" aria-hidden="true">+</span>
+          <div class="o-gets-col keep">
+            <div class="o-gets-head">
+              <img src="logo.png" alt="" loading="lazy">
+              <div><span>בתהליך, ונשאר אצלכם</span><b>המערכת והתוצאות</b></div>
+            </div>
+            <ul>
+              <li>גישה לאפליקציה: מיפוי, תקציב, תזרים, הלוואות ויעדים</li>
+              <li>הבוט בוואטסאפ, שמכיר את הנתונים שלכם ועונה תוך שניות</li>
+              <li>תקציב שבניתם בעצמכם, ושליטה מלאה בהוצאות</li>
+              <li>תוכנית פיננסית לטווח ארוך, שמתאימה ליעדים שלכם בחיים</li>
+              <li>הרגלים חדשים, והביטחון לנהל את הכסף גם בלי היועץ</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 FIT -->
+    <section class="o-sec">
+      <div class="o-wrap">
+        <div class="o-head o-reveal">
+          <span class="o-num">05</span>
           <div><h2>זה מתאים לכם?</h2></div>
         </div>
         <div class="o-pact o-reveal">
