@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="מסכה על העיניים ולידה שטר כסף: לסמוך על מי שמנהל לכם את הכסף בעיניים עצומות">
+  <defs>
+    <linearGradient id="bgm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF9F4"/><stop offset="1" stop-color="#F1EBDD"/></linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bgm)"/>
+  <circle cx="420" cy="300" r="250" fill="#C9A33F" opacity="0.07"/>
+
+  <!-- blindfold -->
+  <g transform="translate(250 200)">
+    <path d="M20 110 C 120 40, 280 40, 380 110 C 280 180, 120 180, 20 110 Z" fill="#2a2a2a"/>
+    <path d="M90 112 q 40 26 80 0" fill="none" stroke="#CFAB47" stroke-width="9" stroke-linecap="round"/>
+    <path d="M230 112 q 40 26 80 0" fill="none" stroke="#CFAB47" stroke-width="9" stroke-linecap="round"/>
+    <path d="M20 110 C -20 130, -40 170, -30 210" fill="none" stroke="#2a2a2a" stroke-width="16" stroke-linecap="round"/>
+    <path d="M20 110 C -10 150, -10 190, 10 225" fill="none" stroke="#2a2a2a" stroke-width="16" stroke-linecap="round"/>
+  </g>
+
+  <!-- banknote -->
+  <g transform="translate(730 220) rotate(-8)">
+    <rect x="0" y="0" width="300" height="160" rx="18" fill="#FFFFFF" stroke="#CFAB47" stroke-width="6"/>
+    <rect x="18" y="18" width="264" height="124" rx="10" fill="none" stroke="#E6DDC8" stroke-width="3"/>
+    <circle cx="150" cy="80" r="42" fill="#CFAB47"/>
+    <text x="150" y="98" font-family="Assistant, 'Segoe UI', Arial, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF" text-anchor="middle">₪</text>
+  </g>
+
+  <g font-family="Assistant, 'Segoe UI', Arial, sans-serif" text-anchor="middle" direction="rtl">
+    <text x="600" y="600" font-size="50" font-weight="700" fill="#1a1a1a">"יש מישהו שמטפל לי בכסף"</text>
+    <text x="600" y="652" font-size="30" fill="#7a746a">ומה קורה כשסומכים עליו בעיניים עצומות</text>
+  </g>
+</svg>
