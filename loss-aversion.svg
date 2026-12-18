@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="מאזניים: הפסד של 100 שקל שוקל פי שניים מרווח של 100 שקל">
+  <defs>
+    <linearGradient id="bgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF9F4"/><stop offset="1" stop-color="#F1EBDD"/></linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bgl)"/>
+  <circle cx="600" cy="290" r="260" fill="#C9A33F" opacity="0.07"/>
+
+  <!-- scale: stand -->
+  <rect x="590" y="130" width="20" height="330" rx="8" fill="#2a2a2a"/>
+  <rect x="500" y="455" width="200" height="22" rx="11" fill="#2a2a2a"/>
+  <circle cx="600" cy="130" r="18" fill="#CFAB47"/>
+
+  <!-- tilted beam: loss side (left in image, lower) -->
+  <g transform="rotate(-14 600 130)">
+    <rect x="330" y="122" width="540" height="16" rx="8" fill="#2a2a2a"/>
+  </g>
+
+  <!-- loss pan (lower, right side of beam end at ~ x=338,y=195) -->
+  <g transform="translate(339 195)">
+    <line x1="0" y1="0" x2="-80" y2="140" stroke="#2a2a2a" stroke-width="4"/>
+    <line x1="0" y1="0" x2="80" y2="140" stroke="#2a2a2a" stroke-width="4"/>
+    <path d="M-110 140 h220 a110 34 0 0 1 -220 0 z" fill="#2a2a2a"/>
+    <rect x="-70" y="62" width="140" height="78" rx="12" fill="#FFFFFF" stroke="#b5483f" stroke-width="5"/>
+    <text x="0" y="117" font-family="Assistant, 'Segoe UI', Arial, sans-serif" font-size="40" font-weight="700" fill="#b5483f" text-anchor="middle">−₪100</text>
+  </g>
+
+  <!-- gain pan (higher) -->
+  <g transform="translate(861 65)">
+    <line x1="0" y1="0" x2="-80" y2="140" stroke="#2a2a2a" stroke-width="4"/>
+    <line x1="0" y1="0" x2="80" y2="140" stroke="#2a2a2a" stroke-width="4"/>
+    <path d="M-110 140 h220 a110 34 0 0 1 -220 0 z" fill="#2a2a2a"/>
+    <rect x="-70" y="62" width="140" height="78" rx="12" fill="#FFFFFF" stroke="#CFAB47" stroke-width="5"/>
+    <text x="0" y="117" font-family="Assistant, 'Segoe UI', Arial, sans-serif" font-size="40" font-weight="700" fill="#9c7a22" text-anchor="middle">+₪100</text>
+  </g>
+
+  <g font-family="Assistant, 'Segoe UI', Arial, sans-serif" text-anchor="middle" direction="rtl">
+    <text x="600" y="600" font-size="50" font-weight="700" fill="#1a1a1a">הפסד כואב פי שניים</text>
+    <text x="600" y="652" font-size="30" fill="#7a746a">משמחת רווח באותו סכום</text>
+  </g>
+</svg>
